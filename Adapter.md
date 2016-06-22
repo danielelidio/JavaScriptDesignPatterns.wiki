@@ -1,7 +1,9 @@
 # Descrição
 
 O Padrão Adapter, também conhecido como Wrapper, como o próprio nome diz, realiza a tradução (Adaptação) de uma interface em outra. Um padrão como este permite que vários componentes em um sistema (módulos do sistema, frameworks de terceiros, etc...) trabalhem juntos, mesmo tendo maneiras diferentes de trabalhar.
+
 Outro caso onde um Adapter pode ser aplicado é durante a refatoração de um sistema, onde as partes de um programa são modificadas e ainda sim precisam continuar se comunicando adequadamente com os outros componentes do sistema.
+
 Quando se modifica um componente, deve-se levar em consideração que outros componentes se comunicam com ele, portanto, qualquer modificação neste componente pode afetar na maneira com que os outros componentes se comunicam com ele. Para resolver este problema, um adaptador pode ser criado a fim de intermediar a comunicação entre estes componentes, i.e, traduzir uma requisição feita por um componente que usa o outro componente modificado (De um modo não mais suportado pelo componente modificado), em uma requisição aceita pelo componente então modificado.
 
 # Exemplo
