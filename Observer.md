@@ -15,5 +15,5 @@ O exemplo provido no código fonte mostra uma classe `Click` que diz ser observ�
 
 Uma outra classe `run` - que no caso da Linguagem Java Script, pode ser visto como uma classe também - cadastra uma função `clickHandler` para que seja executada toda vez que a classe `Click` mudar de estado.
 
-O exemplo pode ser conferido em `your host/observer/`.
+O exemplo pode ser conferido em `http://your host/observer/`.
 
