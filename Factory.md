@@ -31,4 +31,4 @@ Então a classe _GalleryItemFactory_ cuidaria de todo este processo.
 
 Um padrão como o _Facotry_ apoia o princípio GRASP de alta coesão, já que cada classe teria um propósito bem definido para a criação dos objetos, melhorando e muito a manutenabilidade do sistema. Porém isso também aumenta e muito o numero de classes do sistema.
 
-O exemplo pode ser conferido em `your host/factory/`.
+O exemplo pode ser conferido em `http://your host/factory/`.
